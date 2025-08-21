@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OSIS SMK Negeri 1 Rangkasbitung</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f0f2f5 url('https://i.ibb.co/r6mMyYQ/bg-osis.jpg') no-repeat center center fixed;
+      background-size: cover;
+    }
+    header {
+      background: rgba(0,64,128,0.9);
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    header img {
+      width: 80px;
+      height: auto;
+      margin-bottom: 10px;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: rgba(0,102,204,0.9);
+    }
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+      display: block;
+      font-weight: bold;
+    }
+    nav a:hover {
+      background: #004080;
+    }
+    section {
+      padding: 20px;
+      background: rgba(255,255,255,0.9);
+      margin: 20px;
+      border-radius: 10px;
+    }
+    h2 {
+      color: #004080;
+    }
+    .card {
+      background: white;
+      margin: 10px 0;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    footer {
+      background: rgba(0,64,128,0.9);
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+  <script>
+    function showSection(id) {
+      document.querySelectorAll("section").forEach(sec => sec.style.display = "none");
+      document.getElementById(id).style.display = "block";
+    }
+    window.onload = () => showSection("ekstrakurikuler");
+  </script>
+</head>
+<body>
+
+  <header>
+    <!-- Logo sekolah -->
+    <img src="https://i.ibb.co/TWb6Mbc/logo-smkn1.png" alt="Logo SMK Negeri 1 Rangkasbitung">
+    <h1>OSIS SMK Negeri 1 Rangkasbitung</h1>
+    <p>Bersatu, Berprestasi, Berkarya!</p>
+  </header>
+
+  <nav>
+    <a href="#" onclick="showSection('ekstrakurikuler')">Ekstrakurikuler</a>
+    <a href="#" onclick="showSection('organisasi')">Susunan Organisasi</a>
+    <a href="#" onclick="showSection('prestasi')">Prestasi</a>
+  </nav>
+
+  <section id="ekstrakurikuler">
+    <h2>Ekstrakurikuler</h2>
+    <div class="card">Pramuka</div>
+    <div class="card">Paskibra</div>
+    <div class="card">PMR (Palang Merah Remaja)</div>
+    <div class="card">Rohis</div>
+    <div class="card">Futsal</div>
+    <div class="card">Volly</div>
+    <div class="card">Musik & Seni</div>
+  </section>
+
+  <section id="organisasi" style="display:none;">
+    <h2>Susunan Organisasi OSIS</h2>
+    <div class="card"><b>Ketua OSIS:</b> Nama Ketua</div>
+    <div class="card"><b>Wakil Ketua:</b> Nama Wakil Ketua</div>
+    <div class="card"><b>Sekretaris:</b> Nama Sekretaris</div>
+    <div class="card"><b>Bendahara:</b> Nama Bendahara</div>
+    <div class="card"><b>Seksi-seksi:</b>
+      <ul>
+        <li>Seksi Bidang Keagamaan</li>
+        <li>Seksi Bidang Olahraga</li>
+        <li>Seksi Bidang Seni & Budaya</li>
+        <li>Seksi Bidang Humas</li>
+        <li>Seksi Bidang Lingkungan</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="prestasi" style="display:none;">
+    <h2>Prestasi OSIS & Siswa</h2>
+    <div class="card">Juara 1 Lomba PBB Tingkat Kabupaten</div>
+    <div class="card">Juara 2 Futsal Antar SMK</div>
+    <div class="card">Juara 1 Olimpiade Sains Tingkat Provinsi</div>
+    <div class="card">Juara 3 Lomba Musik Band Pelajar</div>
+  </section>
+
+  <footer>
+    &copy; 2025 OSIS SMK Negeri 1 Rangkasbitung
+  </footer>
+
+</body>
+</html>
